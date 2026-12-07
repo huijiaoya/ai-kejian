@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "name": "working-evidence-flow",
+      "observed": "passes",
+      "expectedFailure": null
+    },
+    {
+      "name": "overflow-regression",
+      "observed": "failure detected",
+      "expectedFailure": "horizontal overflow"
+    },
+    {
+      "name": "automatic-network-regression",
+      "observed": "failure detected",
+      "expectedFailure": "automatic HTTP"
+    },
+    {
+      "name": "early-reveal-regression",
+      "observed": "failure detected",
+      "expectedFailure": "expectDisabled"
+    }
+  ]
+}

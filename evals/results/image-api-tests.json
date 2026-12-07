@@ -1,1 +1,7 @@
-{}
+{
+  "passed": true,
+  "tests": 14,
+  "failures": 0,
+  "errors": 0,
+  "network": "local mock gateway only; no external generation requests"
+}

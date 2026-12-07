@@ -1,0 +1,114 @@
+{
+  "version": "1.0.0",
+  "skill_name": "textbook-interactive-courseware",
+  "format_validation": "bundled quick_validate.py passed",
+  "image_api_tests": {
+    "passed": true,
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "network": "local mock gateway only; no external generation requests"
+  },
+  "browser_tool_tests": {
+    "passed": true,
+    "tests": [
+      {
+        "name": "working-evidence-flow",
+        "observed": "passes",
+        "expectedFailure": null
+      },
+      {
+        "name": "overflow-regression",
+        "observed": "failure detected",
+        "expectedFailure": "horizontal overflow"
+      },
+      {
+        "name": "automatic-network-regression",
+        "observed": "failure detected",
+        "expectedFailure": "automatic HTTP"
+      },
+      {
+        "name": "early-reveal-regression",
+        "observed": "failure detected",
+        "expectedFailure": "expectDisabled"
+      }
+    ]
+  },
+  "management_case_checks": {
+    "passed": true,
+    "checks": [
+      "All image elements load offline",
+      "Image elements have alt attributes",
+      "No page horizontal overflow at 320px",
+      "No page horizontal overflow at 390px",
+      "No page horizontal overflow at 768px",
+      "No page horizontal overflow at 1440px",
+      "期望理论：单项改变与零值边界: 1 expectText",
+      "期望理论：单项改变与零值边界: 3 expectText",
+      "期望理论：单项改变与零值边界: 4 expectInputValue",
+      "期望理论：单项改变与零值边界: 7 expectText",
+      "期望理论：单项改变与零值边界: 9 expectText",
+      "期望理论：单项改变与零值边界: 12 expectText",
+      "期望理论：单项改变与零值边界: 15 expectText",
+      "双因素：选择上限与改选清除: 2 expectDisabled",
+      "双因素：选择上限与改选清除: 5 expectDisabled",
+      "双因素：选择上限与改选清除: 7 expectText",
+      "双因素：选择上限与改选清除: 8 expectText",
+      "双因素：选择上限与改选清除: 10 expectHidden",
+      "双因素：选择上限与改选清除: 13 expectText",
+      "公平理论：逐步揭示与真实导出: 2 expectDisabled",
+      "公平理论：逐步揭示与真实导出: 3 expectHidden",
+      "公平理论：逐步揭示与真实导出: 4 expectHidden",
+      "公平理论：逐步揭示与真实导出: 7 expectVisible",
+      "公平理论：逐步揭示与真实导出: 8 expectHidden",
+      "公平理论：逐步揭示与真实导出: 9 expectDisabled",
+      "公平理论：逐步揭示与真实导出: 12 expectVisible",
+      "公平理论：逐步揭示与真实导出: 14 expectText",
+      "公平理论：逐步揭示与真实导出: 16 download",
+      "章节保留、键盘切换与全部复位: 4 expectText",
+      "章节保留、键盘切换与全部复位: 6 expectAttribute",
+      "章节保留、键盘切换与全部复位: 9 expectText",
+      "章节保留、键盘切换与全部复位: 11 expectText",
+      "章节保留、键盘切换与全部复位: 12 expectCount",
+      "章节保留、键盘切换与全部复位: 15 expectInputValue",
+      "No browser script errors",
+      "No automatic HTTP requests during offline use"
+    ],
+    "errors": [],
+    "automaticHttpRequests": [],
+    "cases": [
+      {
+        "name": "期望理论：单项改变与零值边界",
+        "passed": true,
+        "steps": 15
+      },
+      {
+        "name": "双因素：选择上限与改选清除",
+        "passed": true,
+        "steps": 13
+      },
+      {
+        "name": "公平理论：逐步揭示与真实导出",
+        "passed": true,
+        "steps": 16
+      },
+      {
+        "name": "章节保留、键盘切换与全部复位",
+        "passed": true,
+        "steps": 15
+      }
+    ],
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "link_and_credential_scan": "passed; no key-like strings or personal service endpoint",
+  "new_live_generation_requests": 0,
+  "model_behavior_evaluations": "five rubrics prepared; fresh-session and cross-model runs not executed",
+  "classroom_effectiveness": "not tested",
+  "extended_bash_validator": "not run; bash/ruby not available in this environment",
+  "published_to_github": false
+}
