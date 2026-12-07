@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example
+.venv/
+qa/
+generated-images/
+*.generation.json
+dist/
