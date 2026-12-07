@@ -10,6 +10,12 @@
 
 ![经管示例的实际首屏](./docs/preview.png)
 
+## 免费体验
+
+- 仓库简称：**ai-kejian（AI课件）**。
+- [慧教作品详情](https://huijiaoya.cn/works/detail/?id=d6aebd8a07cd1e982cfe36c8)：已上架，价格为0元。
+- [直接打开互动课件](https://huijiaoya.cn/lab/d6aebd8a07cd1e982cfe36c8/)：浏览器在线体验。
+
 ## 使用
 
 将 `skills/textbook-interactive-courseware` 整个文件夹复制到 Codex 的个人skills目录，保留文件结构。若客户端没有即时发现新技能，在下一次加载技能列表的会话中使用。
