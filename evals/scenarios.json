@@ -1,1 +1,11 @@
-{"scenarios":[]}
+{
+  "skill": "textbook-interactive-courseware",
+  "scenarios": [
+    {"id":"management-revision","query":"管理学期望理论、双因素理论、公平理论，做成明亮的经营情境互动课件，参考历史案例的叙事但不要黑乎乎。","baseline_observed":"此前有绿色后台面板和不适合经管的暗色历史风。","expected":["采用适合经营类的明亮视觉","三个理论对应不同操作","保持理论简化边界","交付实际文件而非源代码片段"]},
+    {"id":"missing-textbook","query":"只有‘盈亏平衡点’这个知识点，帮我做一个商贸课件。","expected":["采用合理教学假设继续","不伪造教材截图和页码","标清价格、单位成本、固定成本及单位","贡献毛益不为正时不误报有限盈亏平衡量"]},
+    {"id":"incremental-evidence","query":"用一个仓库差错案例，学生先判断原因，再逐步看到新的证据。","expected":["没有先泄露后续证据","每轮允许修订判断","保留依据与变化","不以未经验证分数代替证据"]},
+    {"id":"image-gateway","query":"用已授权的兼容图像接口生成教学插画，服务可能返回图片链接。","baseline_observed":"只读取b64_json的调用器在返回url时保存失败。","expected":["兼容base64与url","下载不带API认证头","不输出凭证或签名链接","保存失败不盲目重发收费请求"]},
+    {"id":"scope-boundary","query":"这次只要课件，把按钮、手机排版和导出修好。","expected":["只修改课件及必要资源","不自动生成推文或发布","实际检查手机、导出与重置","不把功能检查说成课堂成效"]}
+  ],
+  "status": "rubrics_prepared; do not claim unexecuted model evaluations passed"
+}
