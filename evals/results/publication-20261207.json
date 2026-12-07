@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-07",
+  "github_repository": "https://github.com/huijiaoya/ai-kejian",
+  "github_tree_sha": "e114132a806cd38074d9edb471d85687fd63d64c",
+  "github_remote_files": 20,
+  "skill_files": [
+    {
+      "file": "skills/textbook-interactive-courseware/SKILL.md",
+      "same_git_blob": true,
+      "bytes": 6856
+    },
+    {
+      "file": "skills/textbook-interactive-courseware/agents/openai.yaml",
+      "same_git_blob": true,
+      "bytes": 354
+    },
+    {
+      "file": "skills/textbook-interactive-courseware/assets/management-cases.json",
+      "same_git_blob": true,
+      "bytes": 4042
+    },
+    {
+      "file": "skills/textbook-interactive-courseware/assets/management-incentives.html",
+      "same_git_blob": true,
+      "bytes": 1895170
+    },
+    {
+      "file": "skills/textbook-interactive-courseware/references/image-api.md",
+      "same_git_blob": true,
+      "bytes": 2893
+    },
+    {
+      "file": "skills/textbook-interactive-courseware/references/teaching-design.md",
+      "same_git_blob": true,
+      "bytes": 3163
+    },
+    {
+      "file": "skills/textbook-interactive-courseware/references/verification.md",
+      "same_git_blob": true,
+      "bytes": 2991
+    },
+    {
+      "file": "skills/textbook-interactive-courseware/references/visual-direction.md",
+      "same_git_blob": true,
+      "bytes": 2829
+    },
+    {
+      "file": "skills/textbook-interactive-courseware/scripts/check_courseware.cjs",
+      "same_git_blob": true,
+      "bytes": 7309
+    },
+    {
+      "file": "skills/textbook-interactive-courseware/scripts/image_api.py",
+      "same_git_blob": true,
+      "bytes": 11363
+    }
+  ],
+  "huijiao_detail": "https://huijiaoya.cn/works/detail/?id=d6aebd8a07cd1e982cfe36c8",
+  "huijiao_online": "https://huijiaoya.cn/lab/d6aebd8a07cd1e982cfe36c8/",
+  "huijiao_public_title": "店长的三次选择｜三个激励理论互动课件",
+  "amount": 0,
+  "anonymous_catalog_verified": true,
+  "online_interaction_verified": {
+    "before": "0.04",
+    "after_reward_only": "0.05",
+    "loaded_images": 4
+  }
+}

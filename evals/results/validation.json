@@ -110,5 +110,6 @@
   "model_behavior_evaluations": "five rubrics prepared; fresh-session and cross-model runs not executed",
   "classroom_effectiveness": "not tested",
   "extended_bash_validator": "not run; bash/ruby not available in this environment",
-  "published_to_github": false
+  "published_to_github": true,
+  "repository_url": "https://github.com/huijiaoya/ai-kejian"
 }
